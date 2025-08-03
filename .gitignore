@@ -1,0 +1,23 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# Eclipse/IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+*.DS_Store
+
+# VS Code
+.vscode/
+
+# OS-specific
+Thumbs.db
+.DS_Store
+
+# Environment
+.env
